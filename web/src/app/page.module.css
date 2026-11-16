@@ -1,0 +1,15 @@
+.main {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-4);
+}
+
+.title {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-2xl);
+  color: var(--color-brand);
+}
+
+.lead {
+  color: var(--color-text-muted);
+}

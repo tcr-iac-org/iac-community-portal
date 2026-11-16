@@ -1,0 +1,49 @@
+/*
+ * Design tokens — the ONLY place raw colour values may appear.
+ * Stylelint rejects hex/rgb/hsl colours in every other stylesheet; use var(--…).
+ *
+ * Seeded from the most-used colours in the legacy pages. Phase 2 (design
+ * system) will finalise the palette, type scale and spacing.
+ */
+:root {
+  /* Brand */
+  --color-brand: #004a99;
+  --color-brand-strong: #003580;
+  --color-brand-bright: #06c;
+  --color-brand-soft: #d6edf8;
+  --color-accent: #2e7d4f;
+  --color-accent-soft: #e6f4ec;
+
+  /* Status */
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+
+  /* Neutrals */
+  --color-text: #1a1a2e;
+  --color-text-muted: #5b6475;
+  --color-surface: #fff;
+  --color-surface-alt: #f4f6fb;
+  --color-border: #c8d8eb;
+
+  /* Typography */
+  --font-sans: var(--font-inter), arial, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Shape */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
