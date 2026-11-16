@@ -1,0 +1,79 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--space-8);
+  text-align: center;
+  color: var(--color-on-dark);
+  background: var(--color-brand-strong);
+}
+
+.page h1 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-3xl);
+}
+
+.page p {
+  max-width: 480px;
+  margin: 0 0 var(--space-6);
+  line-height: 1.6;
+  color: var(--color-on-dark-soft);
+}
+
+.form {
+  display: flex;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 460px;
+}
+
+.input {
+  flex: 1;
+  padding: var(--space-3) var(--space-4);
+  font-family: inherit;
+  font-size: var(--text-lg);
+  color: var(--color-on-dark);
+  background: var(--color-brand);
+  border: 2px solid var(--color-brand-bright);
+  border-radius: 10px;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--white-a60);
+}
+
+.go {
+  padding: var(--space-3) var(--space-6);
+  font-family: inherit;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-on-dark);
+  cursor: pointer;
+  background: var(--color-accent);
+  border: none;
+  border-radius: 10px;
+}
+
+.go:hover {
+  background: var(--color-accent-strong);
+}
+
+.status {
+  min-height: 1.2em;
+  margin-top: var(--space-4);
+  font-size: var(--text-base);
+  color: var(--gold-300);
+}
+
+.mapLink {
+  margin-top: var(--space-6);
+  padding: var(--space-2) var(--space-5);
+  font-size: var(--text-md);
+  color: var(--color-on-dark);
+  text-decoration: none;
+  border: 1px solid var(--white-a45);
+  border-radius: var(--radius-pill);
+}

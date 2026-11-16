@@ -5,8 +5,9 @@ import { describe, expect, it } from "vitest";
 const SRC = join(__dirname, "..");
 const TOKENS = readFileSync(join(__dirname, "tokens.css"), "utf8");
 
-// Variables injected at runtime rather than declared in tokens.css.
-const RUNTIME_VARS = new Set(["--font-inter"]);
+// Variables injected at runtime rather than declared in tokens.css:
+// --font-inter comes from next/font; --swatch/--sample are set inline by /styleguide.
+const RUNTIME_VARS = new Set(["--font-inter", "--swatch", "--sample"]);
 
 function cssFiles(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {

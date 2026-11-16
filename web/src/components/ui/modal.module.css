@@ -1,0 +1,38 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--black-a62);
+}
+
+.box {
+  position: relative;
+  width: 95%;
+  max-width: 1200px;
+  max-height: 92vh;
+  padding: var(--space-6);
+  overflow-y: auto;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.title {
+  margin: 0 0 var(--space-4);
+  padding-right: 160px;
+  font-size: var(--text-lg);
+  color: var(--color-brand);
+}
+
+.close {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+}

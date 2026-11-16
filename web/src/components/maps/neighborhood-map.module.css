@@ -1,0 +1,100 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--color-surface-page);
+}
+
+.infoBar {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-2) var(--space-6);
+  font-size: var(--text-md);
+  color: var(--white-a85);
+  background: var(--color-brand-strong);
+}
+
+.infoBar strong {
+  color: var(--color-on-dark);
+}
+
+.infoCount {
+  color: var(--white-a60);
+}
+
+.hint {
+  margin-left: auto;
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--white-a55);
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.map {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
+
+.panel {
+  width: 190px;
+}
+
+.mapError {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+  text-align: center;
+}
+
+.mapError h3 {
+  margin: var(--space-4) 0 var(--space-2);
+  color: var(--color-brand);
+}
+
+.mapError p {
+  max-width: 360px;
+  margin: 0;
+  color: var(--gray-600);
+}
+
+.pieWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pieLabel {
+  margin-top: 2px;
+  padding: 1px 5px;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--navy-900);
+  background: var(--white-a92);
+  border-radius: 3px;
+  box-shadow: var(--shadow-button);
+}
+
+.piePending {
+  width: 16px;
+  height: 16px;
+  background: var(--gray-300);
+  border: 2px solid var(--gray-400);
+  border-radius: 50%;
+}
+
+.popup {
+  font-size: var(--text-sm);
+}
