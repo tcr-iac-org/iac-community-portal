@@ -14,15 +14,21 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "check": "npm run format:check && npm run lint && npm run lint:css && npm run typecheck && npm test"
+    "check": "npm run format:check && npm run lint && npm run lint:css && npm run typecheck && npm test",
+    "data:import": "node scripts/import-legacy-data.mjs"
   },
   "dependencies": {
+    "@turf/turf": "^7.4.0",
+    "leaflet": "^1.9.4",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
+    "@types/leaflet": "^1.9.22",
     "@types/node": "^22.20.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",

@@ -43,3 +43,6 @@ next-env.d.ts
 # playwright
 /playwright-report/
 /test-results/
+
+# runtime data written by the app (concern submissions)
+/.data/

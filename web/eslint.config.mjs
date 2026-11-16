@@ -7,6 +7,11 @@ const eslintConfig = defineConfig([
   ...nextTs,
   {
     rules: {
+      // `_`-prefixed names mark intentionally unused values (e.g. omitted keys).
+      "@typescript-eslint/no-unused-vars": [
+        "error",
+        { argsIgnorePattern: "^_", varsIgnorePattern: "^_", ignoreRestSiblings: true },
+      ],
       // Style guide: styling lives in CSS Modules + tokens, never inline.
       "react/forbid-dom-props": [
         "error",
@@ -20,6 +25,11 @@ const eslintConfig = defineConfig([
         },
       ],
     },
+  },
+  {
+    // The style guide renders each token through an inline CSS variable.
+    files: ["src/app/styleguide/page.tsx"],
+    rules: { "react/forbid-dom-props": "off" },
   },
   globalIgnores([
     ".next/**",

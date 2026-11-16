@@ -1,0 +1,14 @@
+{
+  "_comment": "Concept documents shown in the document viewer at /docs/<slug>. Files live in public/files/.",
+  "tools-intro": { "title": "Tools Intro", "file": "Tools-Intro-for-Tom.pptx" },
+  "telecenter": { "title": "The TeleCenter", "file": "IAC-TeleCenter-Concept.docx" },
+  "community-alliance": { "title": "Community Alliance", "file": "IAC-Community-Alliance-Concept.docx" },
+  "governance": { "title": "Governance", "file": "IAC-Governance-Concept.docx" },
+  "regional-transit": { "title": "Regional Transit", "file": "IAC-Regional-Transit-Concept.docx" },
+  "econsensus-forum": { "title": "E-Consensus Forum", "file": "IAC-eConsensus-Concept.docx" },
+  "visioning-process": { "title": "Visioning Process", "file": "IAC-Visioning-Concept.docx" },
+  "the-lens": { "title": "The Lens", "file": "IAC-Lens-Concept.docx" },
+  "about-viability-index": { "title": "About the Viability Index", "file": "IAC-Viability-Index-Concept.docx" },
+  "workforce-virtualization": { "title": "Workforce Virtualization", "file": "IAC-Workforce-Virtualization-Concept.docx" },
+  "econsensus-report": { "title": "e-Consensus Forum", "file": "eConsensus_Report_Format.pdf" }
+}

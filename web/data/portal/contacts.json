@@ -1,0 +1,8 @@
+[
+  { "name": "Sarah Mitchell", "role": "Community Coordinator", "phone": "(218) 555-0142", "email": "s.mitchell@tcresources.org" },
+  { "name": "Marcus Chen", "role": "Web Designer", "phone": "(218) 555-0187", "email": "m.chen@tcresources.org" },
+  { "name": "Angela Torres", "role": "Volunteer Coordinator", "phone": "(218) 555-0163", "email": "a.torres@tcresources.org" },
+  { "name": "David Whitfield", "role": "TeleCenter Manager", "phone": "(218) 555-0129", "email": "d.whitfield@tcresources.org" },
+  { "name": "Priya Nair", "role": "GIS Analyst", "phone": "(218) 555-0198", "email": "p.nair@tcresources.org" },
+  { "name": "James O'Connell", "role": "Community Outreach Specialist", "phone": "(218) 555-0175", "email": "j.oconnell@tcresources.org" }
+]
