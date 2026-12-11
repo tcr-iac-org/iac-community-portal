@@ -1,0 +1,10 @@
+{
+  "_comment": "Community Concerns Form dropdowns. Area names map to their Specific Topic options (an empty list makes Specific Topic optional). Labels are stored verbatim as the submitted values.",
+  "areas": {
+    "Fiscal Issues": ["Budget", "Taxes", "Fees & Assessments", "Grants & Funding", "Spending Transparency"],
+    "Infrastructure": ["Water", "Sewer", "Cable", "Street", "Bridge", "Electrical", "Phone"],
+    "Safety Issues": ["Dangerous Conditions", "Crime", "Traffic", "Emergency Services", "Lighting"]
+  },
+  "statuses": ["Existing", "In Progress", "Planned", "New"],
+  "fileAccept": "image/*,.pdf,.doc,.docx,.txt,.rtf,.xls,.xlsx"
+}

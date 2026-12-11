@@ -1,0 +1,12 @@
+{
+  "_comment": "Service Center Viability Index scores. Only Brainerd (scid 9) has real data so far, from the May 15, 2025 Viability Monitor report.",
+  "9": {
+    "source": "Community-level scores from the May 15, 2025 Viability Monitor report. Trend/Peer Avg/IAC Avg not yet available.",
+    "final": "7.74",
+    "groups": {
+      "fundamentals": { "summary": "(Score 7.21 · Weight 35%)", "scores": { "hc": "7.49", "ef": "6.91", "ic": "7.61", "cis": "7.25" } },
+      "relationships": { "summary": "(Score 7.27 · Weight 35%)", "scores": { "ese": "7.21", "ecf": "7.59", "ere": "7.03" } },
+      "potential": { "summary": "(Score 6.89 · Weight 30%)", "scores": { "tp": "5.83", "ac": "7.19", "so": "7.66" } }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  background: var(--color-surface-page);
+}

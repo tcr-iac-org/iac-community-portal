@@ -1,0 +1,8 @@
+.next
+node_modules
+playwright-report
+test-results
+package-lock.json
+# Data files are imported verbatim from the legacy site (see scripts/import-legacy-data.mjs)
+data
+public

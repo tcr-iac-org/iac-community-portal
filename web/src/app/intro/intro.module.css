@@ -1,0 +1,36 @@
+.page {
+  overflow: hidden;
+}
+
+.stage {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: var(--space-1) 70px;
+}
+
+.frame {
+  display: inline-flex;
+  max-width: 100%;
+  overflow: hidden;
+  background: var(--blue-500);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.slide {
+  display: block;
+  width: auto;
+  max-width: 1300px;
+  height: auto;
+  max-height: calc(100vh - 180px);
+  object-fit: contain;
+}
+
+@media (width <= 700px) {
+  .stage {
+    padding: var(--space-1) var(--space-4);
+  }
+}

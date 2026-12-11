@@ -1,0 +1,14 @@
+.track {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.background {
+  fill: var(--color-border);
+}
+
+.fill {
+  fill: var(--color-brand-bright);
+}
